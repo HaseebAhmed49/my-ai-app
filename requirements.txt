@@ -1,3 +1,4 @@
 fastapi
 anthropic
 mangum        # ← wraps ASGI apps for serverless (required for Vercel)
+openai
